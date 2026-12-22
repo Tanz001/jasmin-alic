@@ -1,0 +1,6 @@
+{
+  "name": "Link Up — Personal Branding Community (Concept)",
+  "description": "Unofficial concept landing page for Link Up, Jasmin Alić's personal branding coaching community for founders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
